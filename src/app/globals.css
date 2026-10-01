@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Times New Roman";
+  src: local("Times New Roman");
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #000000;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: "Times New Roman", Times, serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Remove default focus outlines for that raw feel */
+*:focus {
+  outline: none;
+}
+
+/* Make images look raw */
+img {
+  max-width: none;
+  user-select: none;
+}
+
+/* Raw text inputs */
+textarea,
+input {
+  background: transparent;
+  border: none;
+  font-family: inherit;
+  color: inherit;
+  resize: none;
+}
