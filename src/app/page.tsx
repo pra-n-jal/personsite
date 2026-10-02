@@ -28,10 +28,18 @@ export default function Home() {
         </div>
 
         <div className="flex justify-between items-center w-full font-bold text-4xl">
-          <Link href="/grim">grim</Link>
-          <Link href="/spectacle">spectacle</Link>
-          <Link href="/sermons">sermons</Link>
-          <Link href="/sinphony">sinphony</Link>
+          <Link href="/grim" className="hover:text-gray-500 transition-colors">
+            grim
+          </Link>
+          <Link href="/spectacle" className="hover:text-gray-500 transition-colors">
+            spectacle
+          </Link>
+          <Link href="/sermons" className="hover:text-gray-500 transition-colors">
+            sermons
+          </Link>
+          <Link href="/sinphony" className="hover:text-gray-500 transition-colors">
+            sinphony
+          </Link>
         </div>
       </div>
     </main>
