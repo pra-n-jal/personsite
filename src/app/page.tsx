@@ -26,6 +26,13 @@ export default function Home() {
             </div>
           </div>
         </div>
+
+        <div className="flex justify-between items-center w-full font-bold text-4xl">
+          <Link href="/grim">grim</Link>
+          <Link href="/spectacle">spectacle</Link>
+          <Link href="/sermons">sermons</Link>
+          <Link href="/sinphony">sinphony</Link>
+        </div>
       </div>
     </main>
   );
