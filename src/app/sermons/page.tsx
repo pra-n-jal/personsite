@@ -1,0 +1,18 @@
+import Link from "next/link";
+
+export default function SermonsIndex() {
+  return (
+    <main className="min-h-screen bg-[#f4f4f4] flex flex-col items-center justify-center font-serif">
+      <div className="max-w-xl w-full px-8">
+        <h1 className="text-5xl font-bold mb-12 tracking-tighter">Sermons.</h1>
+        <ul className="text-xl space-y-4">
+          <li>
+            <Link href="/sermons/avid-cannibal">
+              1. Avid Cannibal, not practising
+            </Link>
+          </li>
+        </ul>
+      </div>
+    </main>
+  );
+}
