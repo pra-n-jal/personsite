@@ -1,6 +1,31 @@
 import Link from "next/link";
 
 const contentMap: Record<string, any> = {
+  "i-am-grotesque": {
+    title: "I am grotesque and I want to kiss her",
+    image: "/i-am-grotesque.png",
+    text: `The patterns on the right edge of my elbow weren't etched by me stumbling over a dozen stairs and falling into a crooked corner of the stairs, i carved it out. I like the rawness of blood, i like the rot and smell and flesh and meat-not meat. Meat is far too materialistic for my objective view of this subjective reality that I experience through a lens of a broken and barren man.
+
+I want to touch her skin like no man could ever dream of touching.
+
+The when of where of what I have seen inside flesh stays unknown. I didn't cu tit because of some exquisite sorrow or some lamentation in yearning, it was just desire. For as long as I have lived I have torn open all things I could get my hand on, machines, toys, people, fabric, and often times my very sense of reality.
+
+I want to melt my lips into hers.
+
+The schizoid sips the tea from his oedipalised fetishisation of culture and tradition masked as a political philosophy and stance.
+
+I want to be silent.
+
+None of it means anything yet it captures it all. The patterns repeat like denim clothes— which don't have repeating patterns. I think I have tore open myself far too many times to not hate evryone else I couldnt. My misanthropy is a symptom of pervert absintence that is forced.
+
+I want to tear her lips open and take her tongue in my mouth.
+
+Will the man of this century die rotting in his cabin, trying to churn out the next greatest post that makes me click, click, click, click, scroll, like, scroll on? Will the man that could kill the bourgeoisie oppressive state sleep under the shed of a fast food chain stall? Will the man that was supposed to strangle me to death as my dreams always showed just… dead? And why am I alive when he always told me I wouldn't make it this far? Why am I nibbling at my own skin? Why am I sinking my teeth into this tender hands of god's image?
+
+Do you know I killed god? Do you know God was mastrubating when I found him? Do you know the smell matched the glutton I saw in the mirror? Do you know that he left us? Are you intersted in buying a different god? Are you intersted in fucking me? Am i dying, or is it just the way I should rot? I think I killed him and I shouldn't have…not god but someone else. I don't think I was great, I think I lied. I think I love you. I think I died. I think I met another man with my face today with a different nose, lips, cheeks, eyes, ears, eyebrows and skin. I think I met another woman with my face today with a different nose, lips, cheeks, eyes, ears, eyebrows and skin.I think I met another child with my face today with a different nose, lips, cheeks, eyes, ears, eyebrows and skin.
+
+I think I want to lick her skin off of her.`
+  },
   "avid-cannibal": {
     title: "Avid Cannibal, not practising",
     image: "/avid-cannibal.png",

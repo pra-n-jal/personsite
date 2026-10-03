@@ -11,6 +11,11 @@ export default function SermonsIndex() {
               1. Avid Cannibal, not practising
             </Link>
           </li>
+          <li>
+            <Link href="/sermons/i-am-grotesque">
+              2. I am grotesque and I want to kiss her
+            </Link>
+          </li>
         </ul>
       </div>
     </main>
