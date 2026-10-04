@@ -50,6 +50,9 @@ export default async function SermonPage({ params }: { params: Promise<{ slug: s
   return (
     <main className="min-h-screen bg-[#f4f4f4] py-16 px-8">
       <div className="w-full max-w-3xl mx-auto">
+        <Link href="/sermons" className="inline-block mb-12 font-sans text-sm font-bold border border-black px-4 py-2 hover:bg-black hover:text-white transition-colors">
+          ← BACK TO SERMONS
+        </Link>
         <h1 className="text-4xl md:text-6xl font-serif font-bold mb-12 tracking-tighter">{data.title}</h1>
         <div className="text-lg md:text-xl font-serif leading-relaxed space-y-6 text-gray-800">
           {data.text.split("\n\n").map((para: string, i: number) => (
