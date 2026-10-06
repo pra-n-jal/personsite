@@ -32,7 +32,10 @@ export default function Canvas({ pageName, children }: { pageName: string; child
         const target = e.target as HTMLElement;
         if (target.closest(".el")) return;
         const nextZ = Math.max(...els.map((el) => el.z || 1), 0) + 1;
-        setEls((p) => [...p, { id: id(), type: "text", x: e.pageX, y: e.pageY, z: nextZ, content: "Text", style: { fontSize: "2rem" } }]);
+        const dateStr = pageName === "grim"
+          ? new Date().toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" }).toLowerCase()
+          : undefined;
+        setEls((p) => [...p, { id: id(), type: "text", x: e.pageX, y: e.pageY, z: nextZ, content: "Text", style: { fontSize: "2rem" }, date: dateStr }]);
       }}
     >
       {children}
