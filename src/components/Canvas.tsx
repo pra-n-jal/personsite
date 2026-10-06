@@ -26,7 +26,15 @@ export default function Canvas({ pageName, children }: { pageName: string; child
   ]);
 
   return (
-    <main className="w-screen h-screen overflow-hidden relative">
+    <main
+      className="w-screen h-screen overflow-hidden relative touch-none"
+      onDoubleClick={(e) => {
+        const target = e.target as HTMLElement;
+        if (target.closest(".el")) return;
+        const nextZ = Math.max(...els.map((el) => el.z || 1), 0) + 1;
+        setEls((p) => [...p, { id: id(), type: "text", x: e.pageX, y: e.pageY, z: nextZ, content: "Text", style: { fontSize: "2rem" } }]);
+      }}
+    >
       {children}
       {els.map((el) => (
         <Draggable key={el.id} position={{ x: el.x, y: el.y }} onStop={(_, d) => {
