@@ -65,6 +65,14 @@ export default function Canvas({ pageName, children }: { pageName: string; child
           setEls((p) => p.map((item) => (item.id === el.id ? { ...item, x: d.x, y: d.y } : item)));
         }}>
           <div className="absolute p-2 border border-black bg-white cursor-move" style={{ zIndex: el.z || 1 }}>
+            {edit && (
+              <div className="absolute -top-6 -left-2 flex gap-1 z-50">
+                <button className="w-5 h-5 bg-black text-white text-xs font-bold" onClick={() => setEls((p) => p.filter((x) => x.id !== el.id))}>X</button>
+                <button className="w-5 h-5 bg-blue-500 text-white text-xs font-bold" onClick={() => setEls((p) => p.map((x) => x.id === el.id ? { ...x, hidden: !x.hidden } : x))}>{el.hidden ? "👁" : "—"}</button>
+                <button className="w-5 h-5 bg-gray-600 text-white text-xs font-bold" onClick={() => setEls((p) => p.map((x) => x.id === el.id ? { ...x, z: (x.z || 1) + 1 } : x))}>↑</button>
+                <button className="w-5 h-5 bg-gray-600 text-white text-xs font-bold" onClick={() => setEls((p) => p.map((x) => x.id === el.id ? { ...x, z: (x.z || 1) - 1 } : x))}>↓</button>
+              </div>
+            )}
             {el.content}
           </div>
         </Draggable>
