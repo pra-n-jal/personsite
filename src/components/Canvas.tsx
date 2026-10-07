@@ -1,4 +1,4 @@
-"use client";
+import React, { useState, useEffect } from "react";
 
 import React, { useState } from "react";
 import Draggable, { DraggableData } from "react-draggable";
@@ -21,6 +21,27 @@ interface El {
 }
 
 export default function Canvas({ pageName, children }: { pageName: string; children?: React.ReactNode }) {
+  const [edit, setEdit] = useState(false);
+
+  useEffect(() => {
+    const down = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        if (localStorage.getItem("adminKey") === "naechr") {
+          setEdit((p) => !p);
+        } else {
+          const pass = prompt("Enter Admin Password:");
+          if (pass === "naechr") {
+            localStorage.setItem("adminKey", pass);
+            setEdit(true);
+          } else if (pass) {
+            alert("Incorrect Admin Password.");
+          }
+        }
+      }
+    };
+    window.addEventListener("keydown", down);
+    return () => window.removeEventListener("keydown", down);
+  }, []);
   const [els, setEls] = useState<El[]>([
     { id: id(), type: "text", x: 100, y: 100, z: 1, content: "Initial item on " + pageName }
   ]);
