@@ -27,6 +27,10 @@ export default function Canvas({ pageName, children }: { pageName: string; child
   useEffect(() => {
     const down = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
+        if (zoom) {
+          setZoom(null);
+          return;
+        }
         if (localStorage.getItem("adminKey") === "naechr") {
           setEdit((p) => !p);
         } else {
