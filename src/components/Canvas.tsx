@@ -73,7 +73,11 @@ export default function Canvas({ pageName, children }: { pageName: string; child
                 <button className="w-5 h-5 bg-gray-600 text-white text-xs font-bold" onClick={() => setEls((p) => p.map((x) => x.id === el.id ? { ...x, z: (x.z || 1) - 1 } : x))}>↓</button>
               </div>
             )}
-            {el.content}
+            {el.type === "image" ? (
+              <img src={el.content} alt="" className="max-w-[350px] max-h-[450px] hover:scale-[1.02] transition-transform duration-300 pointer-events-none" />
+            ) : (
+              <div>{el.content}</div>
+            )}
           </div>
         </Draggable>
       ))}
