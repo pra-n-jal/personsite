@@ -22,6 +22,7 @@ interface El {
 
 export default function Canvas({ pageName, children }: { pageName: string; children?: React.ReactNode }) {
   const [edit, setEdit] = useState(false);
+  const [zoom, setZoom] = useState<string | null>(null);
 
   useEffect(() => {
     const down = (e: KeyboardEvent) => {
@@ -81,6 +82,11 @@ export default function Canvas({ pageName, children }: { pageName: string; child
           </div>
         </Draggable>
       ))}
+      {zoom && (
+        <div className="fixed inset-0 z-[10000] flex items-center justify-center bg-white/90 cursor-zoom-out" onClick={() => setZoom(null)}>
+          <img src={zoom} alt="" className="max-w-[95vw] max-h-[95vh] object-contain drop-shadow-2xl" />
+        </div>
+      )}
     </main>
   );
 }
