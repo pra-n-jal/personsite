@@ -39,7 +39,14 @@ function Audio({ el, edit }: { el: El; edit: boolean }) {
         <button onClick={toggle} className="border border-black px-2 py-0.5 text-xs hover:bg-black hover:text-white transition-colors">
           {play ? "PAUSE" : "PLAY"}
         </button>
-        <div className="flex-1 h-2 border border-black relative">
+        <div className="flex-1 h-2 border border-black relative cursor-pointer" onClick={(e) => {
+            e.stopPropagation();
+            if (!ref.current) return;
+            const b = e.currentTarget.getBoundingClientRect();
+            const pct = (e.clientX - b.left) / b.width;
+            ref.current.currentTime = pct * ref.current.duration;
+            setProg(pct * 100);
+          }}>
           <div className="absolute inset-y-0 left-0 bg-black" style={{ width: `${prog}%` }} />
         </div>
       </div>
