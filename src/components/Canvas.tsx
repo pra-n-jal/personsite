@@ -34,7 +34,19 @@ function Audio({ el, edit }: { el: El; edit: boolean }) {
 
   return (
     <div className="border border-black bg-white flex flex-col min-w-[200px] p-2 gap-2">
-      <div className="font-bold font-mono text-sm truncate">{el.name || "audio"}</div>
+      {edit ? (
+        <input
+          type="text"
+          value={el.name || ""}
+          placeholder="audio"
+          onChange={(e) => {
+            el.name = e.target.value;
+          }}
+          className="font-bold font-mono text-sm truncate bg-transparent border-b border-black outline-none flex-1 min-w-0"
+        />
+      ) : (
+        <div className="font-bold font-mono text-sm truncate">{el.name || "audio"}</div>
+      )}
       <div className="flex items-center gap-2">
         <button onClick={toggle} className="border border-black px-2 py-0.5 text-xs hover:bg-black hover:text-white transition-colors">
           {play ? "PAUSE" : "PLAY"}
