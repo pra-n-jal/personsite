@@ -69,6 +69,8 @@ function Audio({ el, edit }: { el: El; edit: boolean }) {
 
 export default function Canvas({ pageName, children }: { pageName: string; children?: React.ReactNode }) {
   const [edit, setEdit] = useState(false);
+  const [pan, setPan] = useState({ x: 0, y: 0 });
+  const [space, setSpace] = useState(false);
   const [zoom, setZoom] = useState<string | null>(null);
 
   useEffect(() => {
@@ -101,6 +103,7 @@ export default function Canvas({ pageName, children }: { pageName: string; child
   return (
     <main
       className="w-screen h-screen overflow-hidden relative touch-none"
+      onWheel={(e) => !e.ctrlKey && !e.metaKey && setPan((p) => ({ x: 0, y: p.y - e.deltaY }))}
       onDoubleClick={(e) => {
         const target = e.target as HTMLElement;
         if (target.closest(".el")) return;
