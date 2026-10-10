@@ -71,6 +71,8 @@ export default function Canvas({ pageName, children }: { pageName: string; child
   const [edit, setEdit] = useState(false);
   const [pan, setPan] = useState({ x: 0, y: 0 });
   const [space, setSpace] = useState(false);
+  const [selected, setSelected] = useState<string[]>([]);
+  const [boxSelect, setBoxSelect] = useState<{ startX: number; startY: number; endX: number; endY: number } | null>(null);
   const [zoom, setZoom] = useState<string | null>(null);
 
   useEffect(() => {
