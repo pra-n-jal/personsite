@@ -68,6 +68,17 @@ function Audio({ el, edit }: { el: El; edit: boolean }) {
 }
 
 export default function Canvas({ pageName, children }: { pageName: string; children?: React.ReactNode }) {
+  const applyGrid = () => {
+    setEls((p) => {
+      const sorted = [...p].sort((a, b) => a.y - b.y);
+      const cols = 3;
+      return sorted.map((el, i) => ({
+        ...el,
+        x: 50 + (i % cols) * 380,
+        y: 100 + Math.floor(i / cols) * 450,
+      }));
+    });
+  };
   const [edit, setEdit] = useState(false);
   const [pan, setPan] = useState({ x: 0, y: 0 });
   const [space, setSpace] = useState(false);
