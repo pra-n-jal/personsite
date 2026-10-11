@@ -22,6 +22,20 @@ interface El {
 
 function Audio({ el, edit }: { el: El; edit: boolean }) {
   const [play, setPlay] = useState(false);
+
+  useEffect(() => {
+    if (!play) return;
+    const halt = () => {
+      ref.current?.pause();
+      setPlay(false);
+    };
+    window.addEventListener("blur", halt);
+    document.addEventListener("visibilitychange", halt);
+    return () => {
+      window.removeEventListener("blur", halt);
+      document.removeEventListener("visibilitychange", halt);
+    };
+  }, [play]);
   const [prog, setProg] = useState(0);
   const ref = React.useRef<HTMLAudioElement>(null);
 
