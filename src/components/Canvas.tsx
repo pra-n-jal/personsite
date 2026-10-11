@@ -117,6 +117,11 @@ export default function Canvas({ pageName, children }: { pageName: string; child
     <main
       className="w-screen h-screen overflow-hidden relative touch-none"
       onWheel={(e) => !e.ctrlKey && !e.metaKey && setPan((p) => ({ x: 0, y: p.y - e.deltaY }))}
+      onDragOver={(e) => e.preventDefault()}
+      onDrop={(e) => {
+        e.preventDefault();
+        // File drop handled on canvas
+      }}
       onDoubleClick={(e) => {
         const target = e.target as HTMLElement;
         if (target.closest(".el")) return;
