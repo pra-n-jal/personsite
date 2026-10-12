@@ -1,0 +1,579 @@
+{
+  "spectacle": [
+    {
+      "id": "be9d96cb-814e-463e-b42d-1c6212dfc443",
+      "type": "image",
+      "x": 181,
+      "y": 62,
+      "z": 1,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/baddb192-54f9-4258-9fbd-2bb20ed5eda9.jpg",
+      "name": "WIN_20260122_21_00_05_Pro.jpg"
+    },
+    {
+      "id": "01c53732-1175-40c8-aa97-e4e553270b3b",
+      "type": "image",
+      "x": 433,
+      "y": 149,
+      "z": 2,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/67af0d87-fc76-4455-8e0e-a2142cedb5f0.jpg",
+      "name": "IMG_20240625_211444.jpg"
+    },
+    {
+      "id": "10d3ee0e-f427-4c4c-8cd6-f4c4ee44e005",
+      "type": "image",
+      "x": 20,
+      "y": 312,
+      "z": 3,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/a3996565-3ae0-4913-86f1-4ae82903bb06.jpg",
+      "name": "IMG_20250129_202648.jpg"
+    },
+    {
+      "id": "b43928f7-429d-4cc5-a13d-0447b1cb4574",
+      "type": "image",
+      "x": 367,
+      "y": 321,
+      "z": 4,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/263f452b-13ea-40a6-90b1-886cc2b91178.jpg",
+      "name": "1728372481037.jpg"
+    },
+    {
+      "id": "2a6c372f-d6b5-4f12-ab14-8594ad540b9b",
+      "type": "image",
+      "x": 809,
+      "y": 24,
+      "z": 5,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/1524c70b-7e9a-49e4-a556-5d98ed6cfabc.jpg",
+      "name": "IMG_20240903_190507.jpg"
+    },
+    {
+      "id": "d09a7073-8a4e-4b60-837d-7ee0acd2b7b4",
+      "type": "image",
+      "x": 723,
+      "y": 299,
+      "z": 6,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/f7e64b49-486a-464d-b2bc-662681360c03.jpg",
+      "name": "IMG_20240905_175249.jpg"
+    },
+    {
+      "id": "31de3331-4300-4dcc-8ae5-795a4c32b550",
+      "type": "image",
+      "x": 936,
+      "y": 446,
+      "z": 7,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/3ebcdb78-9205-4eb1-af71-747b95317039.jpg",
+      "name": "IMG_20240907_164451.jpg"
+    },
+    {
+      "id": "df1fbfa7-eb7e-4a2c-b359-58f31b4bce84",
+      "type": "image",
+      "x": 345,
+      "y": 558,
+      "z": 8,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/96ffe8d4-6368-41b3-8ae0-21ae1c47aa66.jpg",
+      "name": "IMG_20240928_131941.jpg"
+    },
+    {
+      "id": "24981533-e2da-4070-8fc5-ef017a17a2c8",
+      "type": "image",
+      "x": 616,
+      "y": 463,
+      "z": 9,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/d3c0d527-de11-4e0c-931e-58f351890002.jpg",
+      "name": "IMG_20240928_140045.jpg"
+    },
+    {
+      "id": "10167fb3-1a01-407f-836f-2bc93b55d64c",
+      "type": "image",
+      "x": 14,
+      "y": 763,
+      "z": 10,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/bbb0fa50-7318-4fc5-907d-3bc1a3706842.jpg",
+      "name": "IMG_20241017_173918.jpg"
+    },
+    {
+      "id": "ee950a05-f0a8-42be-b183-83a76af0df6f",
+      "type": "image",
+      "x": 685,
+      "y": 712,
+      "z": 11,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/61a2051f-8b28-463e-b7cc-e7b42ff7fc66.jpg",
+      "name": "IMG_20241225_105219.jpg"
+    },
+    {
+      "id": "83871d76-d7e1-463c-b402-47956a58a263",
+      "type": "image",
+      "x": 346,
+      "y": 1012,
+      "z": 12,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/28edab20-69d6-4e5d-a442-06828c382368.jpg",
+      "name": "IMG_20250110_202449.jpg"
+    },
+    {
+      "id": "a6ea8409-30dc-464c-ba43-0db43531c94d",
+      "type": "image",
+      "x": 931,
+      "y": 1440,
+      "z": 13,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/d0763952-5afd-4d89-a79d-e63469d951db.jpg",
+      "name": "IMG_20250110_203530.jpg"
+    },
+    {
+      "id": "60ee2565-1948-442f-861e-8ee5fe939c87",
+      "type": "image",
+      "x": 589,
+      "y": 1130,
+      "z": 14,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/55d17bfa-6b74-4419-a50c-cfd11f351c77.jpg",
+      "name": "IMG_20251213_084448.jpg"
+    },
+    {
+      "id": "530e3f81-1fa0-438b-a615-daae815ccd80",
+      "type": "image",
+      "x": 159,
+      "y": 1157,
+      "z": 15,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/bf205e4a-af78-4248-a327-5bcd99e6560c.jpg",
+      "name": "IMG_20260130_180725.jpg"
+    },
+    {
+      "id": "3826860e-301e-40c3-92f2-1c0c0f468b08",
+      "type": "image",
+      "x": 931,
+      "y": 1240,
+      "z": 16,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/df4f0869-b931-4c2e-8cc0-1ac3ef3c9101.jpg",
+      "name": "IMG_20260605_103433.jpg"
+    },
+    {
+      "id": "3797a7d9-2901-4fff-96f8-fff47225a88d",
+      "type": "image",
+      "x": 14,
+      "y": 1213,
+      "z": 17,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/438eefae-b645-4a65-8315-2187a0ac56d5.jpg",
+      "name": "IMG_20261002_163442087.jpg"
+    },
+    {
+      "id": "77e903a6-96b6-4a79-9d10-a18393acd62a",
+      "type": "image",
+      "x": 1025,
+      "y": 899,
+      "z": 18,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/6c5c2b4b-2bf4-477b-926c-967d465cdf73.jpg",
+      "name": "IMG_20240904_213847.jpg"
+    },
+    {
+      "id": "12cdb337-6a2e-4e48-9408-85adc71bf9aa",
+      "type": "image",
+      "x": 985,
+      "y": 1052,
+      "z": 19,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/7c2e46ca-4093-47e0-9297-3a4c2f7cc340.jpg",
+      "name": "IMG_20240905_124534.jpg"
+    },
+    {
+      "id": "292c0f47-ac27-4039-9eb5-8b4498e6cc5d",
+      "type": "image",
+      "x": 1241,
+      "y": 1016,
+      "z": 20,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/b5d8c993-d283-4c73-8f05-2dd315843f51.jpg",
+      "name": "IMG_20240914_122050.jpg"
+    },
+    {
+      "id": "9e1f945e-151d-4abe-b95a-165597de7987",
+      "type": "image",
+      "x": 1281,
+      "y": 1056,
+      "z": 21,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/91a9bb95-96e6-4475-9a31-f7c1379abea5.jpg",
+      "name": "IMG_20240927_202115.jpg"
+    },
+    {
+      "id": "536754e8-893c-4057-848d-70db2a3bb44d",
+      "type": "image",
+      "x": 1321,
+      "y": 1096,
+      "z": 22,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/ec1d7edb-fb42-422f-82eb-ecda37e9f134.jpg",
+      "name": "IMG_20241016_185245.jpg"
+    },
+    {
+      "id": "72accabb-9922-4f37-bd7f-4a8c238c46b8",
+      "type": "image",
+      "x": 1361,
+      "y": 1136,
+      "z": 23,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/09dbdf60-9742-4dcd-be2b-850d67ef0aaf.jpg",
+      "name": "IMG_20241106_184356.jpg"
+    },
+    {
+      "id": "f0bd9d67-d908-4690-972b-bdcc5e2d0f8f",
+      "type": "image",
+      "x": 1401,
+      "y": 1176,
+      "z": 24,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/9f988f92-1b71-4790-adda-5f5d54e1a3a7.jpg",
+      "name": "IMG_20241230_174023.jpg"
+    },
+    {
+      "id": "02986653-3661-4a1f-9996-c9898d8867f9",
+      "type": "image",
+      "x": 1441,
+      "y": 1216,
+      "z": 25,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/cd8f5dbe-c292-49b5-9ee1-1475e0a4e33e.jpg",
+      "name": "IMG_20250110_202616.jpg"
+    },
+    {
+      "id": "5976f603-1734-4996-93cb-5ed2589eb361",
+      "type": "image",
+      "x": 1481,
+      "y": 1256,
+      "z": 26,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/b865fc42-f6c1-4e56-a705-223758470a63.jpg",
+      "name": "IMG_20250206_182705.jpg"
+    },
+    {
+      "id": "a04813ee-d105-4373-b018-3d64b10aff52",
+      "type": "image",
+      "x": 1521,
+      "y": 1296,
+      "z": 27,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/e2080171-dc51-43d1-8d9a-efc5f0e9267c.jpg",
+      "name": "IMG_20250210_183853.jpg"
+    },
+    {
+      "id": "442b5ffe-75f2-4c46-9514-962edc3b1b3d",
+      "type": "image",
+      "x": 1561,
+      "y": 1336,
+      "z": 28,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/225fa4e5-37fb-427c-a27e-0962ac599734.jpg",
+      "name": "IMG_20250214_071500.jpg"
+    },
+    {
+      "id": "12cad1df-da75-4247-b18b-1543e5bb4af6",
+      "type": "image",
+      "x": 1601,
+      "y": 1376,
+      "z": 29,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/87ad7204-fb0b-4d81-b0bd-8f5463115f78.jpg",
+      "name": "IMG_20250218_065529_1.jpg"
+    },
+    {
+      "id": "d965a0ac-a81e-4891-b3fc-a0211ae5cae5",
+      "type": "image",
+      "x": 1641,
+      "y": 1416,
+      "z": 30,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/f5211d8c-fa57-4c76-974a-d5b237026aea.jpg",
+      "name": "IMG_20250220_174422.jpg"
+    },
+    {
+      "id": "a254ab32-d258-4d6a-9d32-170fbd34a014",
+      "type": "image",
+      "x": 1681,
+      "y": 1456,
+      "z": 31,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/82f11c6c-cdb4-463d-a595-8c1fc9d6f3e3.jpg",
+      "name": "IMG_20250324_174703.jpg"
+    },
+    {
+      "id": "6738b4db-1943-4057-b371-9f05e8ccc36f",
+      "type": "image",
+      "x": 1721,
+      "y": 1496,
+      "z": 32,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/35655d25-7269-45ff-acd7-02ef6b236f8c.jpg",
+      "name": "IMG_20250629_103159.jpg"
+    },
+    {
+      "id": "155c7198-10ee-4d4b-94ec-fdcc03b7d121",
+      "type": "image",
+      "x": 1761,
+      "y": 1536,
+      "z": 33,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/9546070c-ba0e-4cbb-bce4-a8fdc0faadb4.jpg",
+      "name": "IMG_20260912_151405.jpg"
+    },
+    {
+      "id": "5478b51a-71a4-4fbe-98ec-7bf83d9ed943",
+      "type": "image",
+      "x": 1801,
+      "y": 1576,
+      "z": 34,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/c5964e57-00a7-43c9-aa9c-2b14165e1168.jpg",
+      "name": "IMG-20260906-WA0083.jpg"
+    },
+    {
+      "id": "ebb5c70b-2bfb-4435-9493-5dc91a0f55d3",
+      "type": "image",
+      "x": 1841,
+      "y": 1616,
+      "z": 35,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/4973a190-b23b-4406-9349-c8135a6ed304.jpg",
+      "name": "55687b095ad8268d464da1b904baa920.jpg"
+    },
+    {
+      "id": "d4ede542-f578-4d27-9d23-d7fbb3a158d5",
+      "type": "image",
+      "x": 1881,
+      "y": 1656,
+      "z": 36,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/0b776b6e-fa0b-40e5-bfd5-cbe1b57e18b7.jpg",
+      "name": "20241116184837429.jpg"
+    },
+    {
+      "id": "f94c736c-ab84-4978-b99d-618368225ba1",
+      "type": "image",
+      "x": 1921,
+      "y": 1696,
+      "z": 37,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/ab7713f9-90b8-42cb-a3df-24d2bfb698ca.jpg",
+      "name": "IMG_20240904_212847.jpg"
+    },
+    {
+      "id": "7041b9af-71d9-401e-8569-c82f2ff16158",
+      "type": "image",
+      "x": 1961,
+      "y": 1736,
+      "z": 38,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/a2a76428-5404-444f-8188-963216d914b6.jpg",
+      "name": "IMG_20240905_203138.jpg"
+    },
+    {
+      "id": "f12b831b-8e91-492b-8162-aa0d411fcdde",
+      "type": "image",
+      "x": 2001,
+      "y": 1776,
+      "z": 39,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/5456158e-baed-4d3a-9d59-c144ad3c3df6.jpg",
+      "name": "IMG_20240911_144944.jpg"
+    },
+    {
+      "id": "d77fe56e-a803-459c-84fa-22d971074c03",
+      "type": "image",
+      "x": 2041,
+      "y": 1816,
+      "z": 40,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/3d6d2f86-2f44-447a-bc4c-4071d1273877.jpg",
+      "name": "IMG_20240925_193756.jpg"
+    },
+    {
+      "id": "f60df667-938e-4b00-82b7-102161919bc7",
+      "type": "image",
+      "x": 2081,
+      "y": 1856,
+      "z": 41,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/e8e3e201-0f3c-4222-a53b-46fe0792a759.jpg",
+      "name": "IMG_20241004_162034.jpg"
+    },
+    {
+      "id": "e58d6049-bf9a-4af8-ba6f-c01e60f577a5",
+      "type": "image",
+      "x": 2121,
+      "y": 1896,
+      "z": 42,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/a1ce760d-2b8c-4eaf-954c-a81cda7d53d9.jpg",
+      "name": "IMG_20241206_151650.jpg"
+    },
+    {
+      "id": "30ed8a33-3393-4c9a-8780-23a3a5e88191",
+      "type": "image",
+      "x": 2161,
+      "y": 1936,
+      "z": 43,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/4e4982bb-a305-4cd6-9e8c-6b37325b3c80.jpg",
+      "name": "IMG_20241226_143412.jpg"
+    },
+    {
+      "id": "b770f542-6e8d-48e8-aca4-a0fbaf2ba11f",
+      "type": "image",
+      "x": 2201,
+      "y": 1976,
+      "z": 44,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/9b96067c-8f12-4904-958e-52582f7613d2.jpg",
+      "name": "IMG_20250210_183830.jpg"
+    },
+    {
+      "id": "45aa6a05-af07-4a33-b003-69df1148e292",
+      "type": "image",
+      "x": 2241,
+      "y": 2016,
+      "z": 45,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/56a7f49e-c7e8-4df8-8087-239aa38b7580.jpg",
+      "name": "IMG_20250210_204221.jpg"
+    },
+    {
+      "id": "fdae76de-1ff7-4db8-ad2c-fb303fa23668",
+      "type": "image",
+      "x": 2281,
+      "y": 2056,
+      "z": 46,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/08740105-2cf8-411c-9c03-7a997ef4c8e8.jpg",
+      "name": "IMG_20250214_070745.jpg"
+    },
+    {
+      "id": "f93f95b0-ada9-49fa-a281-8d3add200a22",
+      "type": "image",
+      "x": 2321,
+      "y": 2096,
+      "z": 47,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/bbd26bc3-d395-4a05-86b1-dd14832f2dbe.jpg",
+      "name": "IMG_20250218_071448.jpg"
+    },
+    {
+      "id": "e8a8b5d9-9c8b-4518-8922-a3161784f481",
+      "type": "image",
+      "x": 2361,
+      "y": 2136,
+      "z": 48,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/775fea9c-5efe-4073-ac1d-14f452ec8ee3.jpg",
+      "name": "IMG_20260107_131339.jpg"
+    },
+    {
+      "id": "11866396-1630-4bbf-b3d2-921cec3173fa",
+      "type": "image",
+      "x": 2401,
+      "y": 2176,
+      "z": 49,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/fccc2b93-1303-4e94-a173-2c19d8d4f5e9.jpg",
+      "name": "IMG_20260306_201454.jpg"
+    },
+    {
+      "id": "b622043e-5be8-41c4-b567-59179c1ab794",
+      "type": "image",
+      "x": 2441,
+      "y": 2216,
+      "z": 50,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/6bd98b0f-878d-4a4e-badb-dd12767543d4.jpg",
+      "name": "IMG-20260914-WA0097.jpg"
+    },
+    {
+      "id": "5833e44f-b1a5-4bb1-ba99-0a0805b460ed",
+      "type": "image",
+      "x": 2481,
+      "y": 2256,
+      "z": 51,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/9fd1bb7f-440d-4995-9650-4691b3dc7f88.jpg",
+      "name": "IMG-20260915-WA0027.jpg"
+    },
+    {
+      "id": "cdf12043-bc88-4f61-852d-5cc7c59322d8",
+      "type": "image",
+      "x": 2521,
+      "y": 2296,
+      "z": 52,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/e1089c78-119e-4e59-ad15-f1f9be35b2fa.jpg",
+      "name": "IMG-20260921-WA0045.jpg"
+    },
+    {
+      "id": "6d0696c7-84ca-4006-841b-b0b787bb9c66",
+      "type": "image",
+      "x": 2561,
+      "y": 2336,
+      "z": 53,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/19935eb7-7d92-47b7-b2da-dd9945ff56ae.jpg",
+      "name": "IMG-20260928-WA0042.jpg"
+    },
+    {
+      "id": "f28631a4-42c8-48a9-9faf-223bf192519e",
+      "type": "image",
+      "x": 2601,
+      "y": 2376,
+      "z": 54,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/72c1245d-947e-4944-81a2-63950bf8be97.jpg",
+      "name": "IMG-20260928-WA0048.jpg"
+    },
+    {
+      "id": "32e7fd6d-6b0e-4c7e-85ba-ff595c7e8417",
+      "type": "image",
+      "x": 2641,
+      "y": 2416,
+      "z": 55,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/165e015a-c3e7-4b48-adc4-c219caebb78a.png",
+      "name": "Screenshot 2026-01-17 220216.png"
+    },
+    {
+      "id": "70409687-86b9-4803-98f5-27cc11bf03c1",
+      "type": "image",
+      "x": 2681,
+      "y": 2456,
+      "z": 56,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/dad668de-c4af-412a-b67e-4395ed303af0.jpg",
+      "name": "Screenshot_2026-09-23-21-25-14-121_com.whatsapp.jpg"
+    },
+    {
+      "id": "bb24576a-ff91-4280-9750-bc755ade0a0b",
+      "type": "image",
+      "x": 2721,
+      "y": 2496,
+      "z": 57,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/a9f0e324-4e03-4b9c-be71-bbe3598377f1.jpg",
+      "name": "WIN_20260109_15_50_32_Pro.jpg"
+    }
+  ],
+  "grim": [
+    {
+      "id": "04aca7e1-f351-4ede-b9e1-f149a8c4b328",
+      "type": "text",
+      "x": 57,
+      "y": 147,
+      "content": "today i woke up thinking of the way i used to sing about not wanting to not feel, its a weird nothing the post clarity to numbness, your stagnation is alarming along with your will, may i endure\n\n",
+      "style": {
+        "fontSize": "2rem"
+      },
+      "date": "wednesday, september 23, 2026"
+    },
+    {
+      "id": "7007439d-f174-4db3-a832-71ccb85b7f13",
+      "type": "text",
+      "x": 56,
+      "y": 380,
+      "content": "i feel distraught from the shape that i have taken now, its succulent in a way of how desert men describe mirages or widows their sorrow. i sit beside a flayed god, he is... breathing.\n\n",
+      "style": {
+        "fontSize": "2rem"
+      },
+      "date": "sunday, october 4, 2026"
+    }
+  ],
+  "sinphony": [
+    {
+      "id": "1488c461-2b9e-4f64-b113-c5df0636d99b",
+      "type": "audio",
+      "x": 203,
+      "y": 279,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/33cc547c-689e-480c-b701-7c51d822f8e6.wav",
+      "name": "IDKWHYIAMDOINGTHIS.wav"
+    },
+    {
+      "id": "e5ab59d5-4160-4ab0-b982-c5bf354807e1",
+      "type": "text",
+      "x": 518,
+      "y": 269,
+      "content": "New Text",
+      "style": {
+        "fontSize": "2rem"
+      }
+    },
+    {
+      "id": "b834d94c-cdac-42d1-8366-fbcafadb18d3",
+      "type": "audio",
+      "x": 124,
+      "y": 115,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/53f17846-b6ee-442e-b132-6a2a304e7400.wav",
+      "name": "perfect day.wav"
+    },
+    {
+      "id": "929d0077-2322-4446-a7da-8f433b110d6c",
+      "type": "audio",
+      "x": 200,
+      "y": 500,
+      "z": 2,
+      "content": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/929d0077-2322-4446-a7da-8f433b110d6c.mp3",
+      "name": "heaven_or_jhatvegas.mp3",
+      "cover": "https://okgiocwwlntyuqf0.public.blob.vercel-storage.com/uploads/d7992d54-5d9f-4c17-bed5-a8d66255a5aa.jpg"
+    }
+  ]
+}
