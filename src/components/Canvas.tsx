@@ -123,6 +123,24 @@ export default function Canvas({ pageName, children }: { pageName: string; child
     window.addEventListener("keydown", down);
     return () => window.removeEventListener("keydown", down);
   }, []);
+  const [load, setLoad] = useState(true);
+  useEffect(() => {
+    fetch(`/api/state?page=${pageName}`)
+      .then((r) => r.json())
+      .then((d) => {
+        setEls(d || []);
+        setLoad(false);
+      });
+  }, [pageName]);
+
+  const save = (e: El[]) => {
+    fetch("/api/state", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: `Bearer ${localStorage.getItem("adminKey") || ""}` },
+      body: JSON.stringify({ page: pageName, elements: e }),
+    });
+  };
+
   const [els, setEls] = useState<El[]>([
     { id: id(), type: "text", x: 100, y: 100, z: 1, content: "Initial item on " + pageName }
   ]);
