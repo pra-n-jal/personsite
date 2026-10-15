@@ -16,7 +16,9 @@
     "react-dom": "^19.0.0",
     "tailwind-merge": "^3.0.2",
     "react-draggable": "^4.4.6",
-    "uuid": "^11.1.0"
+    "uuid": "^11.1.0",
+    "@upstash/redis": "^1.39.0",
+    "@vercel/blob": "^0.27.3"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",

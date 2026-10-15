@@ -1,9 +1,29 @@
+import { Redis } from "@upstash/redis";
 import fs from "fs";
 import path from "path";
 
+// Initialize Redis client if Upstash or Vercel KV environment variables are configured
+const redisUrl = process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL;
+const redisToken = process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN;
+
+const redis = redisUrl && redisToken ? new Redis({ url: redisUrl, token: redisToken }) : null;
+
 const localFile = path.join(process.cwd(), "canvas-data.json");
 
+/**
+ * Retrieves canvas elements for a specific page.
+ * Checks cloud KV/Redis first if configured, then falls back to local canvas-data.json.
+ */
 export async function getCanvasState(page: string) {
+  if (redis) {
+    try {
+      const data = await redis.get(`canvas:${page}`);
+      if (data) return data;
+    } catch (err) {
+      console.error("Failed to read state from Redis, falling back to local:", err);
+    }
+  }
+
   try {
     if (fs.existsSync(localFile)) {
       const d = JSON.parse(fs.readFileSync(localFile, "utf-8"));
@@ -12,10 +32,25 @@ export async function getCanvasState(page: string) {
   } catch (err) {
     console.error("Failed to read local canvas-data.json:", err);
   }
+
   return [];
 }
 
+/**
+ * Persists canvas elements for a specific page.
+ * Saves to cloud KV/Redis if configured, and attempts to update local canvas-data.json.
+ */
 export async function saveCanvasState(page: string, elements: unknown[]) {
+  if (redis) {
+    try {
+      await redis.set(`canvas:${page}`, elements);
+    } catch (err) {
+      console.error("Failed to save state to Redis:", err);
+      throw err;
+    }
+  }
+
+  // Attempt to write to local file for dev persistence or local sync
   try {
     let d: Record<string, unknown> = {};
     if (fs.existsSync(localFile)) {
@@ -27,7 +62,7 @@ export async function saveCanvasState(page: string, elements: unknown[]) {
     }
     d[page] = elements;
     fs.writeFileSync(localFile, JSON.stringify(d, null, 2));
-  } catch (err) {
-    console.error("Failed to save local canvas-data.json:", err);
+  } catch {
+    // In serverless cloud environments the filesystem is read-only, which is expected
   }
 }
