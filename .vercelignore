@@ -1,0 +1,4 @@
+# Ignore local media uploads during Vercel build/deploy
+public/uploads
+*.wav
+*.bak
