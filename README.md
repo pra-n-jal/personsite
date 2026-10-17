@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# me
 
-## Getting Started
+A personal portfolio and interactive infinite-canvas archive built with [Next.js 15](https://nextjs.org), Tailwind CSS, TypeScript, Upstash Redis, and Vercel Blob.
 
-First, run the development server:
+## Architecture
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Landing Page (`/`)**: Minimalist personal overview with portrait and section navigation.
+- **Sermons (`/sermons`, `/sermons/[slug]`)**: Editorial reading experience rendered on an infinite canvas with serif typography.
+- **Dynamic Canvas (`/[page]`)**: Freeform spatial board (`/grim`, `/spectacle`, `/sinphony`) supporting draggable text, images, and audio tracks.
+
+## Interactive Canvas Controls
+
+| Action | Shortcut / Trigger | Description |
+|---|---|---|
+| **Toggle Admin Mode** | `Escape` | Prompts for admin password to toggle editing capabilities |
+| **Pan Canvas** | `Space + Drag` or `Mouse Wheel` | Move smoothly across the 2D infinite workspace |
+| **Create Text** | `Double-Click` | Spawns a new editable text node at mouse position (auto-dates on `/grim`) |
+| **Marquee Selection** | `Click + Drag` on background | Selects multiple items within a bounding box |
+| **Group Dragging** | Drag any selected item | Moves all items in the selection together with relative offset |
+| **Auto-Arrange Grid** | `GRID` button in Admin bar | Snaps and sorts elements into responsive columnar grid |
+| **Audio Scrubbing** | Click or drag seek bar | Fluid scrubbable playback with pointer-capture |
+| **Media Upload** | `Paste` or `Drag-and-Drop` | Drop images or audio files directly onto canvas |
+| **Image Lightbox** | Click any image | Opens high-resolution fullscreen zoom modal |
+
+## Environment Variables
+
+Copy `.env.example` to `.env.local` to configure cloud storage:
+
+```env
+ADMIN_TOKEN=naechr
+BLOB_READ_WRITE_TOKEN=
+UPSTASH_REDIS_REST_URL=
+UPSTASH_REDIS_REST_TOKEN=
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+When cloud credentials are not supplied, the app automatically falls back to local disk (`canvas-data.json` and `public/uploads/`).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+# Start local development server
+npm run dev
 
-## Learn More
+# Build for production
+npm run build
 
-To learn more about Next.js, take a look at the following resources:
+# Extract remote Redis & Blob state into local canvas-data.json
+npm run extract
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# Migrate local uploads and canvas state to Vercel Blob & Redis
+node --env-file=.env.local scripts/migrate-to-cloud.mjs
+```
