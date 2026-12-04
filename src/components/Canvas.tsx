@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useCallback, useRef } from "react";
 import Draggable, { DraggableData } from "react-draggable";
 import { v4 as id } from "uuid";
+import { uploadMediaFile } from "@/lib/clientUpload";
 
 type Type = "text" | "image" | "audio";
 
@@ -107,11 +108,12 @@ function Audio({
   const handleFile = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const f = e.target.files?.[0];
     if (!f) return;
-    const d = new FormData();
-    d.append("file", f);
-    const r = await fetch("/api/upload", { method: "POST", body: d, headers: authHeader() });
-    const json = await r.json();
-    if (json.url) setCover(el.id, json.url);
+    try {
+      const json = await uploadMediaFile(f);
+      if (json.url) setCover(el.id, json.url);
+    } catch (err) {
+      alert(err instanceof Error ? err.message : "Cover upload failed.");
+    }
   };
 
   return (
@@ -327,19 +329,19 @@ export default function Canvas({ pageName, children }: { pageName: string; child
   }, []);
 
   const upload = async (f: File, x: number, y: number) => {
-    const d = new FormData();
-    d.append("file", f);
-    const r = await fetch("/api/upload", { method: "POST", body: d, headers: authHeader() });
-    const json = await r.json();
-
-    if (json.url) {
-      const type: Type = f.type.startsWith("audio/") ? "audio" : "image";
+    try {
+      const json = await uploadMediaFile(f);
+      const isAudio =
+        f.type.startsWith("audio/") || /\.(mp3|wav|ogg|m4a|flac|aac)$/i.test(f.name);
+      const type: Type = isAudio ? "audio" : "image";
       setEls((p) => {
         const nextZ = Math.max(...p.map((e) => e.z || 1), 0) + 1;
         const next = [...p, { id: id(), type, x, y, z: nextZ, content: json.url, name: json.name }];
         save(next);
         return next;
       });
+    } catch (err) {
+      alert(err instanceof Error ? err.message : "Upload failed.");
     }
   };
 

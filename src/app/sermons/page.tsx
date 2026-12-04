@@ -16,6 +16,16 @@ export default function SermonsIndex() {
               2. I am grotesque and I want to kiss her
             </Link>
           </li>
+          <li>
+            <Link href="/sermons/anthropology-1" className="hover:italic transition-all">
+              3. Anthropology_1.txt
+            </Link>
+          </li>
+          <li>
+            <Link href="/sermons/non-fiction-addressal" className="hover:italic transition-all">
+              4. non fiction addressal from *******
+            </Link>
+          </li>
         </ul>
         <Link href="/" className="mt-20 inline-block font-sans text-sm font-bold border border-black px-4 py-2 hover:bg-black hover:text-white transition-colors">
           RETURN

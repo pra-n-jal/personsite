@@ -41,6 +41,12 @@ export async function getCanvasState(page: string) {
  * Saves to cloud KV/Redis if configured, and attempts to update local canvas-data.json.
  */
 export async function saveCanvasState(page: string, elements: unknown[]) {
+  if (!redis && process.env.VERCEL) {
+    throw new Error(
+      "Database not configured: set UPSTASH_REDIS_REST_URL and UPSTASH_REDIS_REST_TOKEN (or KV_REST_API_URL and KV_REST_API_TOKEN) in Vercel environment variables."
+    );
+  }
+
   if (redis) {
     try {
       await redis.set(`canvas:${page}`, elements);
