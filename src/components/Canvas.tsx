@@ -277,10 +277,10 @@ export default function Canvas({ pageName, children }: { pageName: string; child
   const dragStartPos = useRef<Record<string, { x: number; y: number }>>({});
 
   useEffect(() => {
-    setViewerKey(localStorage.getItem("viewerKey") || "");
     fetch(`/api/state?page=${pageName}`)
       .then((r) => r.json())
       .then((d) => {
+        setViewerKey(localStorage.getItem("viewerKey") || "");
         setEls(d || []);
         setLoad(false);
       });

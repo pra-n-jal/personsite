@@ -495,15 +495,13 @@ export default function ArchivalWall({ pageName }: { pageName: string }) {
     dpr: 1,
   });
 
-  const editRef = useRef(edit);
-  editRef.current = edit;
   const spaceRef = useRef(false);
 
   useEffect(() => {
-    setViewerKey(localStorage.getItem("viewerKey") || "");
     fetch(`/api/state?page=${pageName}`, { cache: "no-store" })
       .then((r) => r.json())
       .then((d) => {
+        setViewerKey(localStorage.getItem("viewerKey") || "");
         setEls(d || []);
         setLoad(false);
       });

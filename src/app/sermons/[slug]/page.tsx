@@ -2,7 +2,7 @@ import Canvas from "@/components/Canvas";
 import Link from "next/link";
 
 // Just some placeholder content depending on slug
-const contentMap: Record<string, any> = {
+const contentMap: Record<string, { title: string; image?: string; text: string }> = {
   "avid-cannibal": {
     title: "Avid Cannibal, not practising",
     image: "/avid-cannibal.png",
